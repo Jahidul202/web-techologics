@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Tech Flow</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+            color: aliceblue;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+        }
+
+       
+        .left{
+            width:30%;
+            background:#19191a;
+            color:white;
+            padding:40px;
+        }
+
+        .left h1{
+            margin-bottom:30px;
+        }
+
+        .left a{
+            display:block;
+            margin:10px 0;
+            padding:10px;
+            background:#111211;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+            text-align:center;
+        }
+
+        .left a:hover{
+            background:#581dd8;
+        }
+        h2{
+            color: #111211;
+        }
+       
+        .right{
+            width:70%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:#f3f4f6;
+        }
+
+        .form-box{
+            background:white;
+            padding:40px;
+            width:350px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:#5325eb;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        
+
+
+    </style>
+</head>
+<body>
+
+<div class="left">
+    <h1>Tech Flow</h1>
+    <a href="mT.html">Login</a>
+    <a href="reg.html">Registration</a>
+</div>
+
+<div class="right">
+    <div class="form-box">
+        <h2>Login</h2>
+        <form>
+            <input type="email" placeholder="Email Address" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Sign in</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
